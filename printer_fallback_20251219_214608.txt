@@ -1,0 +1,19 @@
+
+---  COMANDA COCINA ---
+ORDEN: #14       19/12/2025 21:46
+CLIENTE: victor
+--------------------------------
+
+(1) Hand Roll Atun Queso Crema
+  Receta:
+    - Atun: 40.0 g
+    - Queso Crema: 20.0 g
+    - Cebollin: 10.0 g
+    - Nori: 1.0 hoja
+    - Palta: 30.0 g
+
+
+(1) Roll Pers. (20 pz): Salmon, Choclito, Queso Crema, Tempura
+
+--------------------------------
+COMENTARIOS: Ninguno

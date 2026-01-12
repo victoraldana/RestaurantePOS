@@ -1,0 +1,272 @@
+[
+    {
+        "activo": 1,
+        "categoria": "Hand roll",
+        "created_at": "2025-09-29 16:48:14.771749",
+        "id": 1,
+        "imagen": "/static/uploads/productos/55d48bfd-50f3-4cfd-9de1-7c1363da17cd_Hand_roll.jpg",
+        "nombre": "Hand Roll PQC",
+        "precio": 2000.0,
+        "updated_at": "2025-09-30 18:44:15.842885"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:15:42.105605",
+        "id": 2,
+        "imagen": "/static/uploads/productos/cc148e82-fcb8-4847-b8ad-11cc54992472_Agua_mineral_gasificada_600ml.jpg",
+        "nombre": "Agua mineral gasificada 600ml",
+        "precio": 800.0,
+        "updated_at": "2025-09-29 19:15:42.105608"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:19:41.575725",
+        "id": 3,
+        "imagen": "/static/uploads/productos/c47d3e2f-6e54-4068-83e1-f29734d2af1f_Sprite_Lata_Original_220ml.jpg",
+        "nombre": "Sprite Lata Original 220ml",
+        "precio": 900.0,
+        "updated_at": "2025-09-29 19:19:41.575730"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:23:39.529489",
+        "id": 4,
+        "imagen": "/static/uploads/productos/1a2b0ee9-ab00-4ba9-a0b1-f9983f2def05_Fanta_lata_original_220ml.jpg",
+        "nombre": "Fanta lata original 220ml",
+        "precio": 900.0,
+        "updated_at": "2025-09-29 19:23:39.529494"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:26:01.439164",
+        "id": 5,
+        "imagen": "/static/uploads/productos/7e9d9abc-ec94-4eda-a3d6-feabc8c230be_Coca_cola_lata_sin_azucar_220ml.jpg",
+        "nombre": "Coca cola lata sin azúcar 220ml",
+        "precio": 900.0,
+        "updated_at": "2025-09-29 19:26:01.439169"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:28:20.816089",
+        "id": 6,
+        "imagen": "/static/uploads/productos/e8b35b89-eb48-4b08-bd2a-300d3ce0e058_Pepsi_cola_lata_original_350ml.jpg",
+        "nombre": "Pepsi cola lata original 350ml",
+        "precio": 1200.0,
+        "updated_at": "2025-09-29 19:28:20.816094"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:30:13.009758",
+        "id": 7,
+        "imagen": "/static/uploads/productos/9a7bb58b-ad99-42d9-b774-b9e0b40a95b8_Coca_cola_lata_sin_azucar_350ml.jpg",
+        "nombre": "Coca cola lata sin azúcar 350ml",
+        "precio": 1200.0,
+        "updated_at": "2025-09-29 19:30:13.009763"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:34:20.683095",
+        "id": 8,
+        "imagen": "/static/uploads/productos/27f1885d-1f99-43a0-ab7a-8c44d98a9f63_Coca_cola_sin_azucar_591ml.jpg",
+        "nombre": "Coca cola sin azúcar 591ml",
+        "precio": 1500.0,
+        "updated_at": "2025-09-29 19:34:20.683100"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:41:14.813162",
+        "id": 9,
+        "imagen": "/static/uploads/productos/accd8691-f9b1-40d0-8530-a71fac7f82c3_Nectar_de_Naranja_del_valle_400ml.jpg",
+        "nombre": "Néctar de Naranja del valle 400ml",
+        "precio": 1300.0,
+        "updated_at": "2025-09-29 19:41:14.813167"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:43:09.310355",
+        "id": 10,
+        "imagen": "/static/uploads/productos/b5b7e92b-a913-4927-8a28-60adf6e59b39_Fanta_original_591ml.jpg",
+        "nombre": "Fanta original 591ml",
+        "precio": 1500.0,
+        "updated_at": "2025-09-29 19:43:43.674472"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:49:21.104947",
+        "id": 11,
+        "imagen": "/static/uploads/productos/7e6f7b27-6bbc-4c7b-8a90-8b5125814400_Nectar_de_Pina_del_Valle_400ml.jpg",
+        "nombre": "Néctar de Piña del Valle 400ml",
+        "precio": 1300.0,
+        "updated_at": "2025-09-29 19:49:21.104952"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:52:36.634106",
+        "id": 12,
+        "imagen": "/static/uploads/productos/6e1623cb-e21b-4c8f-8609-500e6952a32b_Coca_cola_original_591ml.jpg",
+        "nombre": "Coca cola original 591ml",
+        "precio": 1500.0,
+        "updated_at": "2025-09-29 19:52:36.634118"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 19:58:10.408665",
+        "id": 13,
+        "imagen": "/static/uploads/productos/1f33912f-e932-45b8-91de-d98cacd3f840_Coca_cola_Express_sin_azucar_237ml.jpg",
+        "nombre": "Coca cola Express sin azúcar 237ml",
+        "precio": 700.0,
+        "updated_at": "2025-09-29 19:58:10.408674"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 20:05:42.173509",
+        "id": 14,
+        "imagen": "/static/uploads/productos/8122d09e-5de2-439d-99cd-6fc1e6d20304_Sprite_Express_original_237ml.jpg",
+        "nombre": "Sprite Express original 237ml",
+        "precio": 700.0,
+        "updated_at": "2025-09-29 20:05:42.173517"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 20:08:17.212844",
+        "id": 15,
+        "imagen": "/static/uploads/productos/7ab351b9-642e-45c3-ae8e-d76b89033797_Fanta_Express_original_237_ml.jpg",
+        "nombre": "Fanta Express original 237 ml",
+        "precio": 700.0,
+        "updated_at": "2025-09-29 20:08:17.212857"
+    },
+    {
+        "activo": 1,
+        "categoria": "Bebidas",
+        "created_at": "2025-09-29 20:32:30.370809",
+        "id": 16,
+        "imagen": "/static/uploads/productos/9f496ee4-95a6-4296-ad44-ec021873ccf7_Coca_cola_Express_original_237ml.jpg",
+        "nombre": "Coca cola Express original 237ml",
+        "precio": 700.0,
+        "updated_at": "2025-09-29 20:32:30.370818"
+    },
+    {
+        "activo": 1,
+        "categoria": "Hand roll",
+        "created_at": "2025-09-30 18:57:29.649765",
+        "id": 17,
+        "imagen": "/static/uploads/productos/f2f83c6c-7874-45ce-8d0d-6a5274487bee_Hand_roll.jpg",
+        "nombre": "Hand roll PQP",
+        "precio": 2500.0,
+        "updated_at": "2025-09-30 18:57:29.649777"
+    },
+    {
+        "activo": 1,
+        "categoria": "Promoción",
+        "created_at": "2025-09-30 19:12:35.898323",
+        "id": 18,
+        "imagen": "/static/uploads/productos/7dd1d962-31a2-4b8f-afd8-3bfda1a8debf_Imagen_de_WhatsApp_2025-03-17_a_las_13.46.59_b27f7efc.jpg",
+        "nombre": "Promo PQP Tempura",
+        "precio": 8800.0,
+        "updated_at": "2025-09-30 19:12:35.898334"
+    },
+    {
+        "activo": 1,
+        "categoria": "Promoción",
+        "created_at": "2025-09-30 19:38:24.234150",
+        "id": 19,
+        "imagen": "/static/uploads/productos/e8f50d63-7db5-4667-bade-2d52fd1744eb_Imagen_de_WhatsApp_2025-08-06_a_las_17.55.02_28b933c5.jpg",
+        "nombre": "Promo PQP Env. Mixta",
+        "precio": 9800.0,
+        "updated_at": "2025-09-30 19:38:24.234157"
+    },
+    {
+        "activo": 1,
+        "categoria": "Papas",
+        "created_at": "2025-09-30 20:49:51.893274",
+        "id": 20,
+        "imagen": "/static/uploads/productos/9fa31a13-9122-48fa-9530-01c6eda5827b_papas_de_1500.jpg",
+        "nombre": "Papas de 1500",
+        "precio": 1500.0,
+        "updated_at": "2025-09-30 20:49:51.893283"
+    },
+    {
+        "activo": 1,
+        "categoria": "Papas",
+        "created_at": "2025-10-01 14:06:27.779921",
+        "id": 21,
+        "imagen": "/static/uploads/productos/550488e8-6b2d-4d3c-bb25-736f3e5218ba_papas_de_2500.jpg",
+        "nombre": "Papas de 2500",
+        "precio": 2500.0,
+        "updated_at": "2025-10-01 14:06:27.779929"
+    },
+    {
+        "activo": 1,
+        "categoria": "Papas",
+        "created_at": "2025-10-01 14:06:59.222701",
+        "id": 22,
+        "imagen": "/static/uploads/productos/f5ecf9ae-25d7-41dc-a5fa-698fc50dda8e_papas_de_3500.jpg",
+        "nombre": "Papas de 3500",
+        "precio": 3500.0,
+        "updated_at": "2025-10-01 14:06:59.222705"
+    },
+    {
+        "activo": 1,
+        "categoria": "Papas",
+        "created_at": "2025-10-01 14:07:22.940903",
+        "id": 23,
+        "imagen": "/static/uploads/productos/38b444f7-c2da-459b-b95d-7f41067b31b8_papas_de_4500.jpg",
+        "nombre": "Papas de 4500",
+        "precio": 4500.0,
+        "updated_at": "2025-10-01 14:07:22.940907"
+    },
+    {
+        "activo": 1,
+        "categoria": "Arrollados",
+        "created_at": "2025-10-01 14:09:46.832107",
+        "id": 24,
+        "imagen": "/static/uploads/productos/7f46ab2b-6c08-4044-bef7-1e141137e3cc_arollados.jpg",
+        "nombre": "Arrollados Jamón y queso",
+        "precio": 500.0,
+        "updated_at": "2025-10-01 14:12:16.531217"
+    },
+    {
+        "activo": 1,
+        "categoria": "Arrollados",
+        "created_at": "2025-10-01 14:10:28.528477",
+        "id": 25,
+        "imagen": "/static/uploads/productos/97dffa1f-9bca-4e33-b306-96295672117c_arollados.jpg",
+        "nombre": "Arrollados Primavera",
+        "precio": 500.0,
+        "updated_at": "2025-10-01 14:10:28.528483"
+    },
+    {
+        "activo": 1,
+        "categoria": "Salsas",
+        "created_at": "2025-10-02 19:51:14.007048",
+        "id": 26,
+        "imagen": "/static/uploads/productos/5bb69fc1-ab0e-4f1f-a607-031907ba11d0_Salsa_teriyaki.jpg",
+        "nombre": "Salsa teiryaki",
+        "precio": 500.0,
+        "updated_at": "2025-10-02 19:51:14.007057"
+    },
+    {
+        "activo": 1,
+        "categoria": "Promoción",
+        "created_at": "2025-10-02 19:54:48.402088",
+        "id": 27,
+        "imagen": "/static/uploads/productos/170f21cf-0e44-4873-bbf0-65f57ea98ee8_Imagen_de_WhatsApp_2025-03-20_a_las_18.20.39_aa1275d2.jpg",
+        "nombre": "Promo tempura 50 piezas con relleno mixto",
+        "precio": 11990.0,
+        "updated_at": "2025-10-02 19:54:48.402097"
+    }
+]
